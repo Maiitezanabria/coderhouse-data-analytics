@@ -1,6 +1,4 @@
--- Motor utilizado: SQL Server
--- Maitena Zanabria | Modulo 3 | RetailPro / TechStore
--- ATENCION: reconstruye las cuatro tablas y sus datos de ejemplo.
+
 USE master;
 GO
 IF DB_ID(N'Ventas_Tech_DB') IS NULL
